@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# FastAPI / Backend
+.venv/
+venv/
+env/
+*.db
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

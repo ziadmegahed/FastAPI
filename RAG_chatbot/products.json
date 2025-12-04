@@ -1,0 +1,60 @@
+{
+    "products": [
+        {
+            "id": "DEV001",
+            "name": "SmartPhone Pro X15",
+            "description": "Latest flagship smartphone with 6.7-inch AMOLED display, 256GB storage, 12GB RAM, triple camera system (108MP main + 12MP ultra-wide + 10MP telephoto), 5G connectivity, wireless charging, and all-day battery life. Perfect for photography enthusiasts and power users.",
+            "price": 899.99,
+            "quantity": 45
+        },
+        {
+            "id": "DEV002",
+            "name": "Wireless Noise-Cancelling Headphones",
+            "description": "Premium over-ear headphones with active noise cancellation, 40-hour battery life, Bluetooth 5.2, premium leather cushions, and exceptional sound quality. Includes carrying case and audio cable for wired connection.",
+            "price": 349.99,
+            "quantity": 120
+        },
+        {
+            "id": "DEV003",
+            "name": "4K Smart TV 65-inch",
+            "description": "Ultra HD 4K Smart TV with HDR10+, 120Hz refresh rate, built-in streaming apps (Netflix, Prime Video, Disney+), voice control, and Dolby Atmos sound. Features quantum dot technology for vibrant colors and deep blacks.",
+            "price": 1299.99,
+            "quantity": 8
+        },
+        {
+            "id": "DEV004",
+            "name": "Laptop UltraBook Pro",
+            "description": "Thin and light 14-inch business laptop with Intel Core i7 processor, 16GB RAM, 512GB SSD, backlit keyboard, fingerprint reader, and up to 15 hours battery life. Perfect for professionals and students.",
+            "price": 1499.99,
+            "quantity": 0
+        },
+        {
+            "id": "DEV005",
+            "name": "Smart Watch Fitness Tracker",
+            "description": "Advanced smartwatch with heart rate monitoring, GPS tracking, sleep analysis, 50+ workout modes, water resistance (5ATM), and 7-day battery life. Compatible with iOS and Android. Includes multiple watch bands.",
+            "price": 249.99,
+            "quantity": 200
+        },
+        {
+            "id": "DEV006",
+            "name": "Wireless Gaming Mouse",
+            "description": "High-performance gaming mouse with 16000 DPI sensor, programmable RGB lighting, 8 customizable buttons, wireless connectivity with ultra-low latency, and rechargeable battery lasting up to 70 hours.",
+            "price": 79.99,
+            "quantity": 75
+        },
+        {
+            "id": "DEV007",
+            "name": "Portable Bluetooth Speaker",
+            "description": "Compact waterproof speaker with 360-degree sound, 20-hour battery life, USB-C charging, built-in microphone for calls, and multi-device pairing. Perfect for outdoor adventures and parties.",
+            "price": 129.99,
+            "quantity": 150
+        },
+        {
+            "id": "DEV008",
+            "name": "Tablet Pro 12.9-inch",
+            "description": "Professional-grade tablet with Liquid Retina XDR display, M2 chip, 256GB storage, Apple Pencil support, Face ID, 5G connectivity, and all-day battery. Ideal for creative professionals and content creators.",
+            "price": 1099.99,
+            "quantity": 32
+        }
+    ]
+}
